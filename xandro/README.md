@@ -1,14 +1,5 @@
-Version 1.0.0
-Initial public release.
+# Xandro
 
-Features:
-• Personal dashboard
-• Daily task manager
-• Notes
-• Goals
-• Progress tracking
-• Dynamic greeting
-• Live weather
-• Inspirational quotes
-• First-launch onboarding
-• Fully responsive design
+This folder contains the [dashboard on my portfolio](https://mikaelkalesaran.com/xandro/). The [standalone project](https://github.com/biasedfilms/xandro) has its own repository.
+
+Tasks, notes and goals live in the browser. Opening the dashboard on a different domain starts a separate set of records. Clearing site data removes your saved entries.
